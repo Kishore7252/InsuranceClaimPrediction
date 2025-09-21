@@ -1,0 +1,23 @@
+# Core Libraries
+pandas
+numpy
+
+# Visualization (if needed)
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Handling Imbalanced Data
+imbalanced-learn
+
+# Performance & Speed
+joblib
+
+# Jupyter Notebook Support
+jupyter
+notebook
